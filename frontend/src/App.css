@@ -1,0 +1,328 @@
+:root {
+  --ks-green: #168a43;
+  --ks-green-2: #35b832;
+  --ks-dark: #064420;
+  --ks-soft: #f4fff7;
+  --ks-border: rgba(22, 138, 67, 0.18);
+  --ks-muted: #5b6b85;
+  --ks-card: rgba(255, 255, 255, 0.92);
+  --ks-shadow: 0 20px 60px rgba(22, 138, 67, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(64, 201, 92, 0.16), transparent 36%),
+    radial-gradient(circle at bottom right, rgba(148, 220, 77, 0.18), transparent 38%),
+    linear-gradient(135deg, #f7fff9 0%, #eef8e9 48%, #f7fff9 100%);
+  color: #102014;
+}
+
+img {
+  max-width: 100%;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.ks-navbar {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--ks-border);
+  box-shadow: 0 8px 30px rgba(10, 80, 38, 0.06);
+  z-index: 1000;
+}
+
+.brand-logo-wrap {
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
+  max-width: 58px;
+  min-height: 58px;
+  max-height: 58px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(22, 163, 74, 0.25);
+  box-shadow: 0 10px 24px rgba(22, 163, 74, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-logo-wrap .brand-logo,
+img.brand-logo {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 58px !important;
+  max-height: 58px !important;
+  display: block;
+  object-fit: contain !important;
+}
+
+.brand-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--ks-green), var(--ks-green-2));
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 14px 34px rgba(22, 138, 67, 0.28);
+}
+
+.section-title {
+  color: var(--ks-dark);
+  letter-spacing: -0.03em;
+}
+
+.fw-black {
+  font-weight: 900;
+}
+
+.muted-text {
+  color: var(--ks-muted);
+}
+
+.hero-card {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(239, 255, 241, 0.92)),
+    radial-gradient(circle at 90% 10%, rgba(61, 185, 71, 0.12), transparent 28%);
+  border: 1px solid var(--ks-border);
+  border-radius: 32px;
+  box-shadow: var(--ks-shadow);
+}
+
+.soft-card,
+.result-card,
+.listing-card {
+  background: var(--ks-card);
+  border: 1px solid var(--ks-border);
+  border-radius: 24px;
+  box-shadow: var(--ks-shadow);
+}
+
+.result-card {
+  min-height: 100%;
+}
+
+.listing-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.listing-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 60px rgba(22, 138, 67, 0.16);
+}
+
+.btn-kisan {
+  border: none;
+  border-radius: 16px;
+  padding: 0.82rem 1.35rem;
+  font-weight: 800;
+  color: #ffffff;
+  background: linear-gradient(135deg, #16a34a, #58ad05);
+  box-shadow: 0 15px 28px rgba(22, 163, 74, 0.23);
+}
+
+.btn-kisan:hover,
+.btn-kisan:focus {
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 18px 32px rgba(22, 163, 74, 0.29);
+}
+
+.btn-soft {
+  border-radius: 16px;
+  padding: 0.82rem 1.35rem;
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.kisan-tab {
+  border-radius: 999px !important;
+  font-weight: 800;
+  padding: 0.72rem 1.15rem;
+}
+
+.kisan-tab.active {
+  box-shadow: 0 14px 28px rgba(22, 163, 74, 0.22);
+}
+
+.form-label {
+  color: #061b0e;
+}
+
+.form-control,
+.form-select {
+  min-height: 52px;
+  border-radius: 14px;
+  border: 1px solid rgba(22, 138, 67, 0.2);
+  background-color: rgba(255, 255, 255, 0.88);
+  color: #102014;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: rgba(22, 163, 74, 0.65);
+  box-shadow: 0 0 0 0.22rem rgba(22, 163, 74, 0.14);
+}
+
+textarea.form-control {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.badge-soft-green {
+  background: rgba(34, 197, 94, 0.12);
+  color: #087a35;
+  border: 1px solid rgba(34, 197, 94, 0.18);
+}
+
+.badge-soft-yellow {
+  background: rgba(245, 158, 11, 0.14);
+  color: #8a5700;
+  border: 1px solid rgba(245, 158, 11, 0.22);
+}
+
+.badge-soft-red {
+  background: rgba(239, 68, 68, 0.12);
+  color: #b91c1c;
+  border: 1px solid rgba(239, 68, 68, 0.22);
+}
+
+.alert {
+  border: none;
+}
+
+.alert-info {
+  background: #cff6ff;
+  color: #06445c;
+}
+
+.alert-warning {
+  background: #fff6d7;
+  color: #765400;
+}
+
+.alert-light {
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--ks-muted);
+  border: 1px solid var(--ks-border);
+}
+
+.footer-note {
+  color: var(--ks-muted);
+  font-size: 0.92rem;
+  padding-bottom: 2rem;
+}
+
+hr {
+  border-color: rgba(10, 75, 35, 0.18);
+  opacity: 1;
+}
+
+.bg-light {
+  background-color: rgba(250, 255, 250, 0.9) !important;
+}
+
+.border {
+  border-color: var(--ks-border) !important;
+}
+
+.text-success {
+  color: var(--ks-green) !important;
+}
+
+.btn-outline-success {
+  border-color: var(--ks-green);
+  color: var(--ks-green);
+}
+
+.btn-outline-success:hover {
+  background-color: var(--ks-green);
+  border-color: var(--ks-green);
+  color: #ffffff;
+}
+
+.btn-outline-danger {
+  font-weight: 800;
+}
+
+@media (max-width: 768px) {
+  .ks-navbar .container-fluid,
+  main.container-fluid {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .brand-logo-wrap {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    max-width: 50px;
+    min-height: 50px;
+    max-height: 50px;
+  }
+
+  .brand-logo-wrap .brand-logo,
+  img.brand-logo {
+    max-width: 50px !important;
+    max-height: 50px !important;
+  }
+
+  .hero-card {
+    border-radius: 24px;
+  }
+
+  .soft-card,
+  .result-card,
+  .listing-card {
+    border-radius: 20px;
+  }
+
+  .display-5 {
+    font-size: 2.1rem;
+  }
+}
+/* Final logo safety fix */
+body > img,
+#root > img,
+.app-shell > img {
+  display: none !important;
+}
+
+.brand-logo-wrap {
+  width: 58px !important;
+  height: 58px !important;
+  min-width: 58px !important;
+  max-width: 58px !important;
+  min-height: 58px !important;
+  max-height: 58px !important;
+  overflow: hidden !important;
+  flex-shrink: 0 !important;
+}
+
+.brand-logo {
+  width: 58px !important;
+  height: 58px !important;
+  max-width: 58px !important;
+  max-height: 58px !important;
+  object-fit: contain !important;
+  display: block !important;
+}

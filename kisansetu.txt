@@ -1,0 +1,103 @@
+Final Project Direction
+KisanSetu_AI
+
+Gemma 4 Powered Smart Farming & Direct Farmer Market Connect
+
+Main Modules
+1. AI Crop Help
+
+Farmer crop/leaf problem बताएगा या image upload करेगा.
+
+Output:
+
+Possible crop problem
+Reason
+Safe next steps
+Fertilizer/pesticide caution
+Expert verification warning
+Hindi/simple language answer
+2. Weather Risk Advice
+
+Farmer location देगा:
+
+Country
+State
+District
+City/Village
+Crop name
+
+Output:
+
+Rain risk
+Heat/cold risk
+Irrigation advice
+Crop protection steps
+3. Sell My Crop
+
+Farmer अपनी crop listing add करेगा:
+
+Farmer name
+Mobile/contact
+Country
+State
+District
+City/Village
+Crop: Gehu / Chana / Makka / Dhaan
+Quantity
+Expected price
+Available date
+Extra notes
+4. Find Local Crops
+
+Buyer search करेगा:
+
+State
+District
+City/Village
+Crop name
+
+Output:
+
+Nearby farmers
+Crop quantity
+Price
+Contact details
+Direct connect option
+Best UI Pages
+Home Dashboard
+AI Crop Help
+Weather Risk
+Sell My Crop
+Find Local Crops
+Farmer Profile
+Tech Stack Same Rakhenge
+Frontend: React + Tailwind
+Backend: Node.js + Express
+AI: Gemma 4 via Ollama
+Storage: JSON file first, later database
+Image upload: later phase
+
+
+
+Development Steps
+Phase 1
+
+Basic app UI + pages.
+
+Phase 2
+
+AI crop advice backend.
+
+Phase 3
+
+Farmer crop listing form.
+
+Phase 4
+
+Buyer crop search page.
+
+Phase 5
+
+Logo, README, writeup, demo video.
+
+Ab next step me hum iska folder setup + first UI design start karenge.
